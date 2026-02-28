@@ -1,0 +1,46 @@
+.proof-page-resume {
+  min-height: 100vh;
+  background: #fafafa;
+}
+
+.proof-content-resume {
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.proof-container-resume {
+  width: 100%;
+  max-width: 900px;
+}
+
+.proof-container-resume h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.proof-subtitle {
+  font-size: 1.125rem;
+  color: #666666;
+  margin-bottom: 3rem;
+}
+
+.proof-placeholder {
+  background: #ffffff;
+  border: 2px dashed #d0d0d0;
+  border-radius: 8px;
+  padding: 4rem;
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.proof-placeholder p {
+  font-size: 1rem;
+  color: #888888;
+}

@@ -1,0 +1,162 @@
+/* Color Theme Variables */
+.resume-preview.color-teal {
+  --accent-color: hsl(168, 60%, 40%);
+  --accent-light: hsl(168, 60%, 95%);
+}
+
+.resume-preview.color-navy {
+  --accent-color: hsl(220, 60%, 35%);
+  --accent-light: hsl(220, 60%, 95%);
+}
+
+.resume-preview.color-burgundy {
+  --accent-color: hsl(345, 60%, 35%);
+  --accent-light: hsl(345, 60%, 95%);
+}
+
+.resume-preview.color-forest {
+  --accent-color: hsl(150, 50%, 30%);
+  --accent-light: hsl(150, 50%, 95%);
+}
+
+.resume-preview.color-charcoal {
+  --accent-color: hsl(0, 0%, 25%);
+  --accent-light: hsl(0, 0%, 95%);
+}
+
+/* Classic Template - Traditional single-column, serif headings */
+.resume-preview.template-classic {
+  font-family: 'Georgia', serif;
+}
+
+.resume-preview.template-classic .resume-name {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent-color);
+}
+
+.resume-preview.template-classic .resume-header {
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.resume-preview.template-classic .section-title {
+  font-family: 'Georgia', serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-color);
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.resume-preview.template-classic .entry-main {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+/* Modern Template - Two-column with colored sidebar */
+.resume-preview.template-modern {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.resume-preview.template-modern .resume-header {
+  grid-column: 1 / -1;
+  background: var(--accent-color);
+  color: #ffffff;
+  padding: 2rem;
+  margin: 0;
+  border-bottom: none;
+}
+
+.resume-preview.template-modern .resume-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.resume-preview.template-modern .resume-contact,
+.resume-preview.template-modern .resume-links {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.resume-preview.template-modern .resume-sidebar {
+  background: var(--accent-light);
+  padding: 2rem 1.5rem;
+  grid-column: 1;
+}
+
+.resume-preview.template-modern .resume-main {
+  padding: 2rem;
+  grid-column: 2;
+}
+
+.resume-preview.template-modern .section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.resume-preview.template-modern .sidebar-section .section-title {
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* Minimal Template - Clean, generous whitespace, no borders */
+.resume-preview.template-minimal {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  padding: 3rem;
+}
+
+.resume-preview.template-minimal .resume-name {
+  font-size: 2.75rem;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.resume-preview.template-minimal .resume-header {
+  border-bottom: none;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.resume-preview.template-minimal .section-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent-color);
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1.25rem;
+}
+
+.resume-preview.template-minimal .resume-section {
+  margin-bottom: 2.5rem;
+}
+
+.resume-preview.template-minimal .entry-main {
+  font-weight: 600;
+  color: #333333;
+}
+
+.resume-preview.template-minimal .entry-row {
+  margin-bottom: 0.75rem;
+}

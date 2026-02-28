@@ -1,0 +1,42 @@
+.top-bar {
+  height: 60px;
+  background: #111;
+  border-bottom: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.top-bar-left {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.top-bar-center {
+  font-size: 0.95rem;
+  color: #888;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status-badge.complete {
+  background: #1a4d2e;
+  color: #4ade80;
+}
+
+.status-badge.pending {
+  background: #4a3520;
+  color: #fbbf24;
+}

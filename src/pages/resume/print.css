@@ -1,0 +1,264 @@
+/* Print-specific styles for resume */
+
+@media print {
+  /* Hide all UI elements */
+  .resume-nav,
+  .preview-controls,
+  .export-actions,
+  .template-selector,
+  nav,
+  button {
+    display: none !important;
+  }
+  
+  /* Reset page styling */
+  body {
+    background: #ffffff !important;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .preview-page {
+    background: #ffffff !important;
+    min-height: auto;
+  }
+  
+  .preview-content {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  /* Resume document styling */
+  .resume-document {
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    padding: 0.5in !important;
+    margin: 0 !important;
+  }
+  
+  /* Ensure clean page breaks */
+  .resume-section {
+    page-break-inside: avoid;
+  }
+  
+  .resume-entry {
+    page-break-inside: avoid;
+  }
+  
+  /* Header styling */
+  .resume-header {
+    border-bottom: 2px solid #000000 !important;
+    padding-bottom: 0.25in !important;
+    margin-bottom: 0.25in !important;
+  }
+  
+  .resume-name {
+    font-size: 24pt !important;
+    color: #000000 !important;
+  }
+  
+  .resume-contact,
+  .resume-links {
+    font-size: 10pt !important;
+    color: #000000 !important;
+  }
+  
+  /* Section styling */
+  .section-title {
+    font-size: 12pt !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #000000 !important;
+    padding-bottom: 0.05in !important;
+    margin-bottom: 0.1in !important;
+    margin-top: 0.15in !important;
+  }
+  
+  .section-text {
+    font-size: 10pt !important;
+    color: #000000 !important;
+    line-height: 1.4 !important;
+  }
+  
+  /* Entry styling */
+  .entry-main {
+    font-size: 11pt !important;
+    color: #000000 !important;
+  }
+  
+  .entry-sub {
+    font-size: 10pt !important;
+    color: #000000 !important;
+  }
+  
+  .entry-date {
+    font-size: 9pt !important;
+    color: #000000 !important;
+  }
+  
+  .entry-desc {
+    font-size: 10pt !important;
+    color: #000000 !important;
+    line-height: 1.4 !important;
+  }
+  
+  .entry-link {
+    font-size: 9pt !important;
+    color: #000000 !important;
+  }
+  
+  /* Remove any colored backgrounds */
+  * {
+    background: transparent !important;
+    color: #000000 !important;
+  }
+  
+  /* Ensure proper spacing */
+  .resume-section {
+    margin-bottom: 0.15in !important;
+  }
+  
+  .resume-entry {
+    margin-bottom: 0.1in !important;
+  }
+  
+  /* Page setup */
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+  
+  /* Prevent orphans and widows */
+  p, .entry-desc {
+    orphans: 3;
+    widows: 3;
+  }
+  
+  /* Keep related content together */
+  .entry-row {
+    page-break-after: avoid;
+  }
+  
+  .entry-sub {
+    page-break-before: avoid;
+  }
+  
+  /* Skills styling */
+  .skill-group {
+    margin-bottom: 0.1in !important;
+  }
+  
+  .skill-group-label {
+    font-size: 10pt !important;
+    font-weight: 600 !important;
+    color: #000000 !important;
+    margin-bottom: 0.05in !important;
+  }
+  
+  .skill-badges {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.05in !important;
+  }
+  
+  .skill-badge {
+    display: inline-block !important;
+    padding: 0.03in 0.08in !important;
+    background: #f5f5f5 !important;
+    border: 1px solid #d0d0d0 !important;
+    border-radius: 0.1in !important;
+    font-size: 9pt !important;
+    color: #000000 !important;
+  }
+  
+  /* Tech stack styling */
+  .tech-stack-preview {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.05in !important;
+    margin-top: 0.05in !important;
+  }
+  
+  .tech-badge {
+    display: inline-block !important;
+    padding: 0.02in 0.06in !important;
+    background: #e0f2fe !important;
+    border: 1px solid #bae6fd !important;
+    border-radius: 0.08in !important;
+    font-size: 8pt !important;
+    color: #0369a1 !important;
+  }
+  
+  .project-links {
+    display: flex !important;
+    gap: 0.1in !important;
+    margin-top: 0.05in !important;
+    font-size: 9pt !important;
+  }
+  
+  .link-icon {
+    color: #666666 !important;
+  }
+}
+
+/* Print styles for Modern template two-column layout */
+@media print {
+  .resume-document.template-modern {
+    display: grid !important;
+    grid-template-columns: 2.5in 1fr !important;
+    gap: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .resume-document.template-modern .resume-header {
+    grid-column: 1 / -1 !important;
+    background: #333333 !important;
+    color: #ffffff !important;
+    padding: 0.3in !important;
+    margin: 0 !important;
+  }
+  
+  .resume-document.template-modern .resume-name {
+    color: #ffffff !important;
+  }
+  
+  .resume-document.template-modern .resume-contact,
+  .resume-document.template-modern .resume-links {
+    color: #ffffff !important;
+  }
+  
+  .resume-document.template-modern .resume-sidebar {
+    background: #f5f5f5 !important;
+    padding: 0.3in 0.2in !important;
+    grid-column: 1 !important;
+  }
+  
+  .resume-document.template-modern .resume-main {
+    padding: 0.3in 0.2in !important;
+    grid-column: 2 !important;
+  }
+  
+  .resume-document.template-modern .section-title {
+    border-bottom: 2px solid #000000 !important;
+  }
+  
+  /* Hide all UI elements in print */
+  .template-picker,
+  .toast-notification,
+  .ats-score-circular,
+  .preview-sidebar,
+  .export-section {
+    display: none !important;
+  }
+  
+  /* Make preview main full width */
+  .preview-content {
+    grid-template-columns: 1fr !important;
+    padding: 0 !important;
+  }
+  
+  .preview-main {
+    width: 100% !important;
+  }
+}

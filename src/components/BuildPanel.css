@@ -1,0 +1,128 @@
+.build-panel-content {
+  padding: 2rem;
+}
+
+.panel-section {
+  margin-bottom: 2rem;
+}
+
+.panel-section h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.prompt-textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 1rem;
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  font-size: 0.875rem;
+  resize: vertical;
+  margin-bottom: 1rem;
+}
+
+.copy-btn,
+.build-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.copy-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.copy-btn:hover {
+  background: #1d4ed8;
+}
+
+.build-btn {
+  background: #7c3aed;
+  color: #fff;
+}
+
+.build-btn:hover {
+  background: #6d28d9;
+}
+
+.upload-section {
+  border-top: 1px solid #333;
+  padding-top: 2rem;
+}
+
+.upload-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.upload-btn {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.upload-btn.success {
+  background: #16a34a;
+  color: #fff;
+}
+
+.upload-btn.success:hover {
+  background: #15803d;
+}
+
+.upload-btn.error {
+  background: #dc2626;
+  color: #fff;
+}
+
+.upload-btn.error:hover {
+  background: #b91c1c;
+}
+
+.upload-btn.screenshot {
+  background: #0891b2;
+  color: #fff;
+}
+
+.upload-btn.screenshot:hover {
+  background: #0e7490;
+}
+
+.upload-status {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.upload-status.worked {
+  background: #1a4d2e;
+  color: #4ade80;
+}
+
+.upload-status.error {
+  background: #4a1a1a;
+  color: #f87171;
+}
+
+.upload-status.screenshot {
+  background: #1a3a4a;
+  color: #67e8f9;
+}

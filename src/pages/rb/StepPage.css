@@ -1,0 +1,29 @@
+.step-page {
+  max-width: 900px;
+}
+
+.step-page h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.step-description {
+  font-size: 1.125rem;
+  color: #888;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.step-content {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.step-content p {
+  color: #aaa;
+  line-height: 1.6;
+}

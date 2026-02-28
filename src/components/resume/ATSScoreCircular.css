@@ -1,0 +1,139 @@
+.ats-score-circular {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.score-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.score-circle-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.score-circle {
+  display: block;
+}
+
+.circle-progress {
+  transition: stroke-dashoffset 0.5s ease, stroke 0.3s ease;
+}
+
+.circle-progress.needs-work {
+  stroke: #ef4444;
+}
+
+.circle-progress.getting-there {
+  stroke: #f59e0b;
+}
+
+.circle-progress.strong {
+  stroke: #10b981;
+}
+
+.score-content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1;
+}
+
+.score-max {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #666666;
+  margin-top: 0.25rem;
+}
+
+.score-status {
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+
+.score-status.needs-work {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.score-status.getting-there {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.score-status.strong {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.score-suggestions {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.score-suggestions h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 0 1rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.score-suggestions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.score-suggestions li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #f9fafb;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.score-suggestions li:last-child {
+  margin-bottom: 0;
+}
+
+.suggestion-text {
+  color: #333333;
+  flex: 1;
+}
+
+.suggestion-points {
+  font-weight: 600;
+  color: #10b981;
+  margin-left: 1rem;
+  white-space: nowrap;
+}

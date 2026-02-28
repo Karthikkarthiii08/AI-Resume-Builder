@@ -1,0 +1,11 @@
+.context-header {
+  padding: 1.5rem 2rem;
+  background: #0f0f0f;
+  border-bottom: 1px solid #222;
+}
+
+.context-header h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #fff;
+}
